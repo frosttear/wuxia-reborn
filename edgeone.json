@@ -4,12 +4,22 @@
   "redirects": [
     {
       "source": "/gal/dreamhealer",
-      "destination": "/gal/dreamhealer/",
+      "destination": "https://dreamhealer.frosttear.fun/",
       "statusCode": 301
     },
     {
       "source": "/gal/dreamhealer/engine",
-      "destination": "/gal/dreamhealer/engine/",
+      "destination": "https://dreamhealer.frosttear.fun/engine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/gal/dreamhealer/",
+      "destination": "https://dreamhealer.frosttear.fun/",
+      "statusCode": 301
+    },
+    {
+      "source": "/gal/dreamhealer/*",
+      "destination": "https://dreamhealer.frosttear.fun/:splat",
       "statusCode": 301
     },
     {
